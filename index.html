@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Play Store Style App Page — Mockup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" class="play-logo" aria-hidden="true">
+          <path fill="#34A853" d="M1 1v22l10-7z"></path>
+          <path fill="#4285F4" d="M23 12L5 1v22z"></path>
+          <path fill="#FBBC05" d="M1 1l10 7L23 12z"></path>
+          <path fill="#EA4335" d="M1 23l10-7L23 12z"></path>
+        </svg>
+        <span class="brand-text">Google Play</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" aria-label="search">🔍</button>
+        <button class="icon-btn" aria-label="help">❓</button>
+        <img src="assets/avatar-placeholder.png" alt="avatar" class="avatar" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="app-card" role="region" aria-label="App details">
+      <div class="app-card-left">
+        <div class="app-icon-wrap">
+          <!-- Put your provided image at assets/play-earn.png -->
+          <img src="assets/play-earn.png" alt="PlayEarn app icon" class="app-icon" />
+        </div>
+      </div>
+
+      <div class="app-card-right">
+        <h1 class="app-title">PlayEarn</h1>
+        <div class="app-dev">Your Studio</div>
+        <div class="meta-row">
+          <div class="meta">
+            <div class="meta-value">4.5★</div>
+            <div class="meta-label">3.12Cr reviews</div>
+          </div>
+          <div class="meta">
+            <div class="meta-value">50Cr+</div>
+            <div class="meta-label">Downloads</div>
+          </div>
+          <div class="meta">
+            <div class="age-badge">12+</div>
+            <div class="meta-label">Rated for 12+</div>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button class="install-btn">Install</button>
+        </div>
+
+        <div class="actions-row">
+          <button class="action ghost"><span class="share-icon">🔗</span>Share</button>
+          <button class="action ghost"><span class="bookmark-icon">🔖</span>Add to wishlist</button>
+        </div>
+
+        <div class="info-row">
+          <div class="info-line">
+            <span class="info-icon">🖥️</span>
+            <div>This app is available for your device</div>
+          </div>
+          <div class="info-line">
+            <span class="info-icon">🏠</span>
+            <div>You can share this with your family. <a href="#">Learn more about Family Library.</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screenshots">
+      <div class="screenshots-inner" id="screenshots">
+        <!-- Example screenshots; replace with your own or leave placeholders -->
+        <figure class="shot"><img src="assets/shot1.png" alt="screenshot 1" /></figure>
+        <figure class="shot"><img src="assets/shot2.png" alt="screenshot 2" /></figure>
+        <figure class="shot"><img src="assets/shot3.png" alt="screenshot 3" /></figure>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="nav-item">Games</div>
+    <div class="nav-item active">Apps</div>
+    <div class="nav-item">Books</div>
+    <div class="nav-item">Children</div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
